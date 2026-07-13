@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Librería de componentes UI para el sistema Help Desk de gestión de incidentes.">
+  <title>UI Kit | Sistema de Gestión de Incidentes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+  <header class="site-header">
+    <div class="container header-layout">
+      <div>
+        <p class="eyebrow">Design System · Help Desk</p>
+        <h1>Biblioteca de componentes UI</h1>
+        <p class="header-description">
+          Piezas reutilizables para una interfaz coherente, accesible y adaptable
+          del sistema de gestión de incidentes.
+        </p>
+      </div>
+      <span class="version-badge" aria-label="Versión 1.0">v1.0</span>
+    </div>
+  </header>
+
+  <main id="contenido-principal" class="container main-content">
+    <nav class="component-nav" aria-label="Navegación de componentes">
+      <a href="#fundamentos">Fundamentos</a>
+      <a href="#botones">Botones</a>
+      <a href="#formularios">Formularios</a>
+      <a href="#tarjetas">Tarjetas</a>
+      <a href="#prioridades">Prioridades</a>
+      <a href="#alertas">Alertas</a>
+    </nav>
+
+    <section id="fundamentos" class="component-section" aria-labelledby="titulo-fundamentos">
+      <div class="section-heading">
+        <p class="section-number">01</p>
+        <div>
+          <h2 id="titulo-fundamentos">Fundamentos visuales</h2>
+          <p>Paleta corporativa y reglas base definidas mediante variables CSS.</p>
+        </div>
+      </div>
+
+      <div class="color-grid" aria-label="Paleta de colores del sistema">
+        <article class="color-token">
+          <span class="color-swatch color-swatch--primary" aria-hidden="true"></span>
+          <div><strong>Primario</strong><code>#1D4ED8</code></div>
+        </article>
+        <article class="color-token">
+          <span class="color-swatch color-swatch--secondary" aria-hidden="true"></span>
+          <div><strong>Secundario</strong><code>#475569</code></div>
+        </article>
+        <article class="color-token">
+          <span class="color-swatch color-swatch--success" aria-hidden="true"></span>
+          <div><strong>Éxito</strong><code>#15803D</code></div>
+        </article>
+        <article class="color-token">
+          <span class="color-swatch color-swatch--warning" aria-hidden="true"></span>
+          <div><strong>Advertencia</strong><code>#B45309</code></div>
+        </article>
+        <article class="color-token">
+          <span class="color-swatch color-swatch--danger" aria-hidden="true"></span>
+          <div><strong>Peligro</strong><code>#B91C1C</code></div>
+        </article>
+        <article class="color-token">
+          <span class="color-swatch color-swatch--surface" aria-hidden="true"></span>
+          <div><strong>Superficie</strong><code>#FFFFFF</code></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="botones" class="component-section" aria-labelledby="titulo-botones">
+      <div class="section-heading">
+        <p class="section-number">02</p>
+        <div>
+          <h2 id="titulo-botones">Botones</h2>
+          <p>Variantes semánticas con estados de interacción y foco visible.</p>
+        </div>
+      </div>
+
+      <div class="demo-panel">
+        <div class="button-group" aria-label="Variantes de botones">
+          <button class="btn btn--primary" type="button">Crear ticket</button>
+          <button class="btn btn--secondary" type="button">Guardar borrador</button>
+          <button class="btn btn--danger" type="button">Eliminar ticket</button>
+          <button class="btn btn--primary" type="button" disabled>Procesando</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="formularios" class="component-section" aria-labelledby="titulo-formularios">
+      <div class="section-heading">
+        <p class="section-number">03</p>
+        <div>
+          <h2 id="titulo-formularios">Controles de formulario</h2>
+          <p>Campos con etiquetas asociadas, ayuda contextual y estados de foco.</p>
+        </div>
+      </div>
+
+      <form class="demo-panel form-grid" action="#" method="post">
+        <div class="form-field form-field--wide">
+          <label for="asunto">Asunto del incidente</label>
+          <input id="asunto" name="asunto" type="text" placeholder="Ej.: No puedo acceder al sistema" autocomplete="off">
+          <small>Describa el problema en una frase breve.</small>
+        </div>
+
+        <div class="form-field">
+          <label for="categoria">Categoría</label>
+          <select id="categoria" name="categoria">
+            <option value="">Seleccione una categoría</option>
+            <option>Acceso y contraseñas</option>
+            <option>Hardware</option>
+            <option>Software</option>
+            <option>Red y conectividad</option>
+          </select>
+        </div>
+
+        <div class="form-field">
+          <label for="correo">Correo del solicitante</label>
+          <input id="correo" name="correo" type="email" placeholder="usuario@ejemplo.com" autocomplete="email">
+        </div>
+
+        <div class="form-field form-field--wide">
+          <label for="descripcion">Descripción</label>
+          <textarea id="descripcion" name="descripcion" rows="4" placeholder="Incluya los pasos realizados y el mensaje de error."></textarea>
+        </div>
+
+        <div class="form-actions form-field--wide">
+          <button class="btn btn--primary" type="submit">Registrar incidente</button>
+          <button class="btn btn--secondary" type="reset">Limpiar</button>
+        </div>
+      </form>
+    </section>
+
+    <section id="tarjetas" class="component-section" aria-labelledby="titulo-tarjetas">
+      <div class="section-heading">
+        <p class="section-number">04</p>
+        <div>
+          <h2 id="titulo-tarjetas">Tarjetas de tickets</h2>
+          <p>Contenedores para presentar información operativa de manera legible.</p>
+        </div>
+      </div>
+
+      <div class="ticket-grid">
+        <article class="ticket-card">
+          <header class="ticket-card__header">
+            <div>
+              <p class="ticket-card__id">INC-2026-0048</p>
+              <h3>Error al iniciar sesión</h3>
+            </div>
+            <span class="badge badge--high">Alta</span>
+          </header>
+          <p class="ticket-card__description">
+            El usuario recibe un mensaje de credenciales inválidas después de restablecer su contraseña.
+          </p>
+          <dl class="ticket-card__meta">
+            <div><dt>Estado</dt><dd>En progreso</dd></div>
+            <div><dt>Asignado a</dt><dd>Soporte N1</dd></div>
+            <div><dt>Actualizado</dt><dd>Hace 12 min</dd></div>
+          </dl>
+          <footer class="ticket-card__footer">
+            <a class="text-link" href="#tarjetas">Ver detalle <span aria-hidden="true">→</span></a>
+          </footer>
+        </article>
+
+        <article class="ticket-card">
+          <header class="ticket-card__header">
+            <div>
+              <p class="ticket-card__id">INC-2026-0049</p>
+              <h3>Impresora sin conexión</h3>
+            </div>
+            <span class="badge badge--medium">Media</span>
+          </header>
+          <p class="ticket-card__description">
+            El equipo administrativo no detecta la impresora de red ubicada en el segundo piso.
+          </p>
+          <dl class="ticket-card__meta">
+            <div><dt>Estado</dt><dd>Abierto</dd></div>
+            <div><dt>Asignado a</dt><dd>Sin asignar</dd></div>
+            <div><dt>Actualizado</dt><dd>Hace 35 min</dd></div>
+          </dl>
+          <footer class="ticket-card__footer">
+            <a class="text-link" href="#tarjetas">Ver detalle <span aria-hidden="true">→</span></a>
+          </footer>
+        </article>
+      </div>
+    </section>
+
+    <section id="prioridades" class="component-section" aria-labelledby="titulo-prioridades">
+      <div class="section-heading">
+        <p class="section-number">05</p>
+        <div>
+          <h2 id="titulo-prioridades">Etiquetas de prioridad</h2>
+          <p>Badges compactos que combinan color y texto para no depender solo del color.</p>
+        </div>
+      </div>
+
+      <div class="demo-panel badge-group" aria-label="Niveles de prioridad">
+        <span class="badge badge--high">Alta</span>
+        <span class="badge badge--medium">Media</span>
+        <span class="badge badge--low">Baja</span>
+      </div>
+    </section>
+
+    <section id="alertas" class="component-section" aria-labelledby="titulo-alertas">
+      <div class="section-heading">
+        <p class="section-number">06</p>
+        <div>
+          <h2 id="titulo-alertas">Mensajes de alerta</h2>
+          <p>Retroalimentación visual complementaria para acciones del sistema.</p>
+        </div>
+      </div>
+
+      <div class="alert-stack">
+        <div class="alert alert--success" role="status">
+          <strong>Ticket creado.</strong>
+          <span>La solicitud fue registrada correctamente.</span>
+        </div>
+        <div class="alert alert--warning" role="status">
+          <strong>Revisión necesaria.</strong>
+          <span>Falta seleccionar la categoría del incidente.</span>
+        </div>
+        <div class="alert alert--danger" role="alert">
+          <strong>No se pudo guardar.</strong>
+          <span>Verifique su conexión e inténtelo nuevamente.</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>UI Kit del Sistema de Gestión de Incidentes · Actividad 5 · 2026</p>
+    </div>
+  </footer>
+</body>
+</html>
